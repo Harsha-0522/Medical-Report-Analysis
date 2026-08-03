@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anaheim:wght@400..800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/png" href="resources/icon.png" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dr.Genos</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js"></script>
+  </head>
+  <body>
+    <div class="first-page" id="page">
+      <div class="details-top">
+        <div class="subdetails-top">
+          <div class="heading-container">
+            <h2 class="heading">DR</h2>
+            <h1 class="heading">GENOS</h1>
+          </div>
+          <div class="intro">
+            <p>
+              Hi! I’m Genos!,<br />
+              I’m your smart medical assistant, here to help you analyze and
+              summarize your medical test reports with ease! Just upload your
+              report, and I’ll break down the complex details into simple, easy.
+            </p>
+          </div>
+        </div>
+        <div class="genos-image">
+          <img src="resources/home/genos.png" alt="dr.genos" />
+        </div>
+      </div>
+      <div class="details-bot">
+        <p class="subdetails-bot">
+          No more medical jargon—just clear, helpful information to keep you
+          informed about your health. Let’s make sense of your reports together!
+        </p>
+      </div>
+      <div class="popup-container hide" id="popup-container">
+        <div class="pop-up" id="popup-toggle">
+          <div class="card" id="card">
+            <span class="glass"></span>
+            <div class="content">
+              <span
+                ><button class="button" id="txt" onclick="txt_redirect()">
+                  TEXT
+                </button></span
+              >
+            </div>
+          </div>
+
+          <div class="card" id="card">
+            <span class="glass"></span>
+            <div class="content">
+              <span
+                ><button class="button" id="img" onclick="img_redirect()">
+                  IMAGE
+                </button></span
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="popup-button">
+      <div class="button-borders">
+        <button class="primary-button" id="button" onclick="popup()">
+          Get Started
+        </button>
+      </div>
+    </div>
+  </body>
+</html>

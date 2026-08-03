@@ -1,0 +1,134 @@
+.card {
+  width: 450px;
+  height: 514px;
+  background: #fffbfb00;
+  backdrop-filter: blur(9px);
+  z-index: 1;
+  transition-duration: 0.5s;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0px 0px 5px 1px #ffffff;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.button {
+  border-radius: 9px;
+  background: transparent;
+  width: 432px;
+  height: 504px;
+  border-color: transparent;
+  font-family: impact;
+  font-size: 60px;
+  color: white;
+  letter-spacing: 4px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+.choice-input {
+  height: auto;
+  width: 1000px;
+  background: transparent;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: row;
+  gap: 75px;
+  margin: 0px;
+}
+
+body {
+  background-image: url(../resources/test/background.png);
+}
+
+.page {
+  margin: 0px;
+  margin-left: 70px;
+  margin-top: 55px;
+  display: flex;
+  flex-direction: column;
+}
+
+.home-button {
+  background-color: #ee504f;
+  border: none;
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+  font-size: 60px;
+  color: white;
+}
+
+.home-button:hover {
+  color: rgb(0, 0, 0);
+}
+
+.heading {
+  display: inline;
+}
+
+.heading p {
+  font-family: impact;
+  color: white;
+  font-size: 50px;
+  font-weight: lighter;
+  text-align: center;
+  margin: 0px;
+}
+
+.card-container {
+  margin: 0px;
+  margin-left: 408px;
+  margin-top: 60px;
+}
+
+.details {
+  font-family: "Poppins";
+  font-size: 30px;
+  color: white;
+  text-align: center;
+}
+
+.info {
+  font-size: 20px;
+  font-family: "Poppins";
+}
+
+.inside-button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 155px;
+}
+
+.button:hover {
+  transform: scale(1.1);
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.back-button{
+  height: 65px;
+  width: 65px;
+  border-radius: 50px;
+  border: none;
+  background-color: transparent;
+  background-image: url(../resources/back-static.png);
+}
+
+.back-button:hover{
+  height: 65px;
+  width: 65px;
+  border-radius: 50px;
+  border: none;
+  background-color: transparent;
+  background-image: url(../resources/back-hover.png);
+}
+
+.back{
+  height: auto;
+  width: min-content;
+  position: relative;
+  top: -40px;
+}

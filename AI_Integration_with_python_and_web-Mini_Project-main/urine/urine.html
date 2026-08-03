@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="urine_script.js"></script>
+    <link rel="stylesheet" href="urine.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Heebo:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:ital,wght@0,400..700;1,400..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/png" href="../resources/icon.png" />
+    <title>Dr.Genos</title>
+  </head>
+  <body>
+    <div class="page">
+      <div class="left-container">
+        <div class="home">
+          <button onclick="home_redirect()" class="home-button">
+            DR GENOS
+          </button>
+        </div>
+        <div class="heading">
+          <h1>Let us know <br />your report</h1>
+          <h2>And we will fetch you the answer</h2>
+        </div>
+        <div class="back">
+          <button class="back-button" onclick="history_back()">
+        </div>
+      </div>
+
+      <div class="right-container">
+        <div class="table-input">
+          <form id="urine-form" class="form-urine">
+            <div class="form-content">
+              <div>
+                <label for="color" class="label">COLOR:</label>
+                <input type="text" id="color" name="color" class="input" /><br /><br />
+          
+                <label for="appearance" class="label">APPEARANCE:</label>
+                <input type="text" id="appearance" name="appearance" class="input" /><br /><br />
+          
+                <label for="specificGravity" class="label">SPECIFIC GRAVITY:</label>
+                <input type="text" id="specificGravity" name="specific_gravity" class="input" /><br /><br />
+          
+                <label for="ph" class="label">PH:</label>
+                <input type="text" id="ph" name="ph" class="input" /><br /><br />
+          
+                <label for="protein" class="label">PROTEIN:</label>
+                <input type="text" id="protein" name="protein" class="input" /><br /><br />
+          
+                <label for="glucose" class="label">GLUCOSE:</label>
+                <input type="text" id="glucose" name="glucose" class="input" /><br /><br />
+          
+                <label for="ketones" class="label">KETONES:</label>
+                <input type="text" id="ketones" name="ketones" class="input" /><br /><br />
+          
+                <label for="bilirubin" class="label">BILIRUBIN:</label>
+                <input type="text" id="bilirubin" name="bilirubin" class="input" /><br /><br />
+
+                <label for="urobilinogen" class="label">UROBILINOGEN:</label>
+                <input type="text" id="urobilinogen" name="urobilinogen" class="input" /><br /><br />
+          
+                <label for="blood" class="label">BLOOD:</label>
+                <input type="text" id="blood" name="blood" class="input" /><br /><br />
+          
+                <label for="nitrites" class="label">NITRITES:</label>
+                <input type="text" id="nitrites" name="nitrites" class="input" /><br /><br />
+
+                <label for="albumin" class="label">ALBUMIN:</label>
+                <input type="text" id="albumin" name="albumin" class="input" /><br /><br />
+
+                <label for="extra" class="label">OTHERS:</label>
+                <textarea id="extra" name="extra" class="input extra_input"></textarea>
+              </div>
+              <div>
+                <label for="wbcs" class="label">WHITE BLOOD CELLS (WBCS):</label>
+                <input type="text" id="wbcs" name="wbcs" class="input" /><br /><br />
+          
+                <label for="rbcs" class="label">RED BLOOD CELLS (RBCS):</label>
+                <input type="text" id="rbcs" name="rbcs" class="input" /><br /><br />
+          
+                <label for="epithelialCells" class="label">EPITHELIAL CELLS:</label>
+                <input type="text" id="epithelialCells" name="epithelial_cells" class="input" /><br /><br />
+          
+                <label for="casts" class="label">CASTS:</label>
+                <input type="text" id="casts" name="casts" class="input" /><br /><br />
+          
+                <label for="crystals" class="label">CRYSTALS:</label>
+                <input type="text" id="crystals" name="crystals" class="input" /><br /><br />
+
+                <label for="bacteria" class="label">BACTERIA:</label>
+                <input type="text" id="bacteria" name="bacteria" class="input" /><br /><br />
+          
+                <label for="yeast" class="label">YEAST:</label>
+                <input type="text" id="yeast" name="yeast" class="input" /><br /><br />
+          
+                <label for="mucus" class="label">MUCUS:</label>
+                <input type="text" id="mucus" name="mucus" class="input" /><br /><br />
+          
+                <label for="urineCulture" class="label">URINE CULTURE:</label>
+                <input type="text" id="urineCulture" name="urine_culture" class="input" /><br /><br />
+          
+                <label for="pusCells" class="label">PUS CELLS:</label>
+                <input type="text" id="pusCells" name="pus_cells" class="input" /><br /><br />
+          
+                <label for="sugar" class="label">SUGAR:</label>
+                <input type="text" id="sugar" name="sugar" class="input" /><br /><br />
+          
+                <label for="reaction" class="label">REACTION:</label>
+                <input type="text" id="reaction" name="reaction" class="input" /><br /><br />
+          
+
+              </div>
+
+            </div>
+            <button type="submit" class="button">SUBMIT</button>
+            <button type="reset" class="button">CLEAR</button>
+          </form>
+          
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

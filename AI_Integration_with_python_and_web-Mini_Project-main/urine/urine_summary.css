@@ -1,0 +1,97 @@
+body {
+    background-color: #ffffff;
+    margin: 0px;
+  }
+  
+  .page {
+    display: flex;
+    flex-direction: row;
+    margin-left: 90px;
+  }
+  
+  .left-container {
+    position: absolute;
+    width: 730px;
+    height: 945px;
+    background-color: #E47140;
+    margin: 0px;
+    display: inline;
+  }
+  
+  .home-button {
+    background-color: #E47140;
+    border: none;
+    font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+    font-size: 60px;
+    color: white;
+  }
+  
+  .home-button:hover {
+    color: rgb(0, 0, 0);
+  }
+  
+  .home {
+    height: 86px;
+    padding-top: 30px;
+    padding-left: 35px;
+  }
+  
+  .heading {
+    font-family: "Heebo";
+  }
+  
+  h1 {
+    height: 255px;
+    padding-top: 170px;
+    padding-left: 35px;
+    font-size: 70px;
+    font-weight: normal;
+    color: white;
+  }
+  h2 {
+    height: auto;
+    padding-left: 35px;
+    font-size: 35px;
+    color: white;
+    font-weight: 300;
+  }
+  
+  .right-container {
+      position: absolute;
+      left: 850px;
+      width: 525px;
+      height: 911px;
+      margin: 0px;
+      font-family: "Familjen Grotesk";
+  }
+  
+  .back-button {
+    height: 65px;
+    width: 65px;
+    border-radius: 50px;
+    border: none;
+    background-color: transparent;
+    background-image: url(../resources/back-static.png);
+  }
+  
+  .back-button:hover {
+    height: 65px;
+    width: 65px;
+    border-radius: 50px;
+    border: none;
+    background-color: transparent;
+    background-image: url(../resources/back-hover.png);
+  }
+  
+  .back {
+    padding-top: 165px;
+    padding-left: 30px;
+  }
+  
+  .para {
+      width: 965px;
+      font-size: 28px;
+      text-align: justify;
+      margin-top: 180px;
+  }
+  

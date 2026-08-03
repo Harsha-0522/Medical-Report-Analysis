@@ -1,0 +1,145 @@
+body {
+  background-color: #ffffff;
+  margin: 0px;
+}
+
+.page {
+  display: flex;
+  flex-direction: row;
+  margin-left: 90px;
+}
+
+.left-container {
+  width: 730px;
+  height: 945px;
+  background-color: #e47140;
+  margin: 0px;
+  display: inline;
+}
+
+.home-button {
+  background-color: #e47140;
+  border: none;
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+  font-size: 60px;
+  color: white;
+}
+
+.home-button:hover {
+  color: rgb(0, 0, 0);
+}
+
+.home {
+  height: 86px;
+  padding-top: 30px;
+  padding-left: 35px;
+}
+
+.heading {
+  font-family: "Heebo";
+}
+
+h1 {
+  height: 255px;
+  padding-top: 170px;
+  padding-left: 35px;
+  font-size: 70px;
+  font-weight: normal;
+  color: white;
+}
+h2 {
+  height: auto;
+  padding-left: 35px;
+  font-size: 35px;
+  color: white;
+  font-weight: 300;
+}
+
+.right-container {
+  width: auto;
+  height: 911px;
+  margin: 0px;
+  font-family: "Familjen Grotesk";
+}
+
+.form-urine {
+  padding: 20px;
+}
+
+.input {
+  background-color: #d9d9d9;
+  width: 240px;
+  height: 48px;
+  border-radius: 4px;
+  border: none;
+  font-size: 17px;
+  padding-left: 10px;
+}
+
+.form-content {
+  display: flex;
+  flex-direction: row;
+  gap: 108px;
+  height: 715px;
+  overflow-y: scroll;
+  overflow-x: hidden;
+}
+
+.label {
+  display: block;
+  font-size: 17px;
+}
+
+.table-input {
+  padding-left: 145px;
+  padding-top: 55px;
+}
+
+.button {
+  background-color: #e47140;
+  width: 220px;
+  height: 37px;
+  border-radius: 4px;
+  border: none;
+  margin-top: 16px;
+  margin-left: 57px;
+  color: white;
+  font-size: 17px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.button:active {
+  transform: translateY(1px);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+.back-button {
+  height: 65px;
+  width: 65px;
+  border-radius: 50px;
+  border: none;
+  background-color: transparent;
+  background-image: url(../resources/back-static.png);
+}
+
+.back-button:hover {
+  height: 65px;
+  width: 65px;
+  border-radius: 50px;
+  border: none;
+  background-color: transparent;
+  background-image: url(../resources/back-hover.png);
+}
+
+.back {
+  padding-top: 50px;
+  padding-left: 30px;
+}
+
+.extra_input{
+  height: 100px;
+}

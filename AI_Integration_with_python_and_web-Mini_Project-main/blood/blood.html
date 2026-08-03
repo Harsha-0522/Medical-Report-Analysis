@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="blood_script.js"></script>
+    <link rel="stylesheet" href="blood.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Heebo:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:ital,wght@0,400..700;1,400..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/png" href="../resources/icon.png" />
+    <title>Dr.Genos</title>
+  </head>
+  <body>
+    <div class="page">
+      <div class="left-container">
+        <div class="home">
+          <button onclick="home_redirect()" class="home-button">
+            DR GENOS
+          </button>
+        </div>
+        <div class="heading">
+          <h1>Let us know <br />your report</h1>
+          <h2>And we will fetch you the answer</h2>
+        </div>
+        <div class="back">
+          <button class="back-button" onclick="history_back()">
+        </div>
+      </div>
+
+      <div class="right-container">
+        <div class="table-input">
+          <form id="blood-form" class="form-blood">
+            <div class="form-content">
+              <div>
+                <label for="hemoglobin" class="label">HEMOGLOBIN (Hb):</label>
+                <input
+                  type="text"
+                  id="hemoglobin"
+                  name="hemoglobin"
+                  class="input"
+                /><br /><br />
+
+                <label for="hematocrit" class="label">HEMATOCRIT (Hct):</label>
+                <input
+                  type="text"
+                  id="hematocrit"
+                  name="hematocrit"
+                  class="input"
+                /><br /><br />
+
+                <label for="rbc" class="label">RBC Count:</label>
+                <input
+                  type="text"
+                  id="rbc"
+                  name="rbc"
+                  class="input"
+                /><br /><br />
+
+                <label for="mcv" class="label">MCV:</label>
+                <input
+                  type="text"
+                  id="mcv"
+                  name="mcv"
+                  class="input"
+                /><br /><br />
+
+                <label for="mch" class="label">MCH:</label>
+                <input
+                  type="text"
+                  id="mch"
+                  name="mch"
+                  class="input"
+                /><br /><br />
+
+                <label for="mchc" class="label">MCHC:</label>
+                <input
+                  type="text"
+                  id="mchc"
+                  name="mchc"
+                  class="input"
+                /><br /><br />
+
+                <label for="rdw" class="label">RDW:</label>
+                <input
+                  type="text"
+                  id="rdw"
+                  name="rdw"
+                  class="input"
+                /><br /><br />
+
+                <label for="wbc" class="label">WBC Count:</label>
+                <input
+                  type="text"
+                  id="wbc"
+                  name="wbc"
+                  class="input"
+                /><br /><br />
+                <label for="extra" class="label">OTHERS:</label>
+                <textarea id="extra" name="extra" class="input extra_input"></textarea>
+              </div>
+              <div>
+                <label for="platelet" class="label">PLATELET Count:</label>
+                <input
+                  type="text"
+                  id="platelet"
+                  name="platelet"
+                  class="input"
+                /><br /><br />
+
+                <label for="serumIron" class="label">SERUM IRON:</label>
+                <input
+                  type="text"
+                  id="serumIron"
+                  name="serum_iron"
+                  class="input"
+                /><br /><br />
+
+                <label for="tibc" class="label">TIBC:</label>
+                <input
+                  type="text"
+                  id="tibc"
+                  name="tibc"
+                  class="input"
+                /><br /><br />
+
+                <label for="ferritin" class="label">FERRITIN:</label>
+                <input
+                  type="text"
+                  id="ferritin"
+                  name="ferritin"
+                  class="input"
+                /><br /><br />
+
+                <label for="transferrin" class="label"
+                  >TRANSFERRIN SATURATION:</label
+                >
+                <input
+                  type="text"
+                  id="transferrin"
+                  name="transferrin_saturation"
+                  class="input"
+                /><br /><br />
+
+                <label for="vitaminB12" class="label">VITAMIN B12:</label>
+                <input
+                  type="text"
+                  id="vitaminB12"
+                  name="vitamin_b12"
+                  class="input"
+                /><br /><br />
+
+                <label for="folate" class="label">FOLATE:</label>
+                <input
+                  type="text"
+                  id="folate"
+                  name="folate"
+                  class="input"
+                /><br /><br />
+
+                <label for="reticulocyte" class="label">RETICULOCYTE %:</label>
+                <input
+                  type="text"
+                  id="reticulocyte"
+                  name="reticulocyte"
+                  class="input"
+                /><br /><br />
+              </div>
+            </div>
+            <button type="submit" class="button">SUBMIT</button>
+            <button type="reset" class="button">CLEAR</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
